@@ -36,6 +36,10 @@ class User extends Authenticatable
             'password' => 'hashed',
         ];
     }
+    public function comentarios()
+{
+    return $this->hasMany(Comentario::class);
+}
 
     /**
      * Define o relacionamento de 1 para Muitos (1:N).
